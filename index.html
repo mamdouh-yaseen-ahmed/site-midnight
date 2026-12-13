@@ -505,12 +505,14 @@
       </div>
     </div>
     <div class="foot-base">
-      <span>© 2026 Mamdouh Yaseen Ahmed</span>
+      <span>© <span data-year>2026</span> Mamdouh Yaseen Ahmed</span>
       <a href="#top">Back to top</a>
     </div>
   </div>
 </footer>
 
 <script src="midnight.js" defer></script>
+<script>/* The footer year is rendered from the reader's clock so it cannot go stale. */
+(function(){var y=new Date().getFullYear();var els=document.querySelectorAll("[data-year]");for(var i=0;i<els.length;i++){els[i].textContent=y;}})();</script>
 </body>
 </html>
