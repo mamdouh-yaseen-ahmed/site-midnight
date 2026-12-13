@@ -161,7 +161,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .about-art img {
   position: relative; border-radius: 20px; border: 1px solid var(--line-2);
-  width: 100%; aspect-ratio: 4 / 4.4; object-fit: cover; object-position: 50% 22%;
+  width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 20%;
   box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.9);
 }
 .about-body p + p { margin-top: 0.95rem; }
@@ -228,7 +228,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tl-projects em { font-style: normal; color: var(--text); }
 
 /* ---------- projects ---------- */
-.prj-grid { margin-top: 2.6rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.1rem; }
+.prj-grid { margin-top: 2.6rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 1.1rem; }
 .prj {
   position: relative; overflow: hidden; background: var(--card); border: 1px solid var(--line);
   border-radius: var(--radius); padding: 1.5rem 1.4rem 1.6rem; display: flex; flex-direction: column;
@@ -363,3 +363,29 @@ ul { margin: 0; padding: 0; list-style: none; }
 .doc-foot .wrap { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; justify-content: space-between; font-size: 0.84rem; color: var(--muted); }
 .doc-foot a { color: var(--text); }
 .doc-foot a:hover { color: var(--accent); }
+
+/* ---------- grouped employer timeline ---------- */
+.tl-item--wide { width: 100%; margin-left: 0; padding-right: 0; padding-left: 0; }
+.tl-item--wide .tl-dot { display: none; }
+.tl-card--wide { border-left: 2px solid rgba(247, 200, 69, 0.45); }
+.tl-sub { border-top: 1px solid var(--line); margin-top: 1.15rem; padding-top: 1rem; }
+.tl-sub:first-of-type { border-top: 0; margin-top: 0.9rem; padding-top: 0; }
+.tl-sub-date { color: var(--accent); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+.tl-sub-role { font-size: 0.98rem; margin-top: 0.3rem; }
+.tl-sub p { margin-top: 0.5rem; font-size: 0.88rem; }
+.tl-sub ul { margin-top: 0.6rem; display: grid; gap: 0.4rem; }
+.tl-sub li { position: relative; padding-left: 1.05rem; font-size: 0.88rem; }
+.tl-sub li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+/* ---------- education stack ---------- */
+.edu-stack { margin-top: 2.4rem; display: grid; gap: 1.2rem; }
+.edu-card--degree { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 1.3rem; }
+.edu-card--degree h3 { font-size: 1rem; }
+.edu-card--degree p { margin-top: 0; font-size: 0.9rem; }
+.edu-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem 1.8rem; }
+
+@media (max-width: 46rem) {
+  .edu-list { grid-template-columns: 1fr; }
+  .tl-item--wide { padding-left: 1.9rem; }
+  .tl-item--wide .tl-dot { display: block; left: 0; }
+}
