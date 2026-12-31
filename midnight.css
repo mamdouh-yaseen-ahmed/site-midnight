@@ -301,7 +301,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .reveal.in { opacity: 1; transform: none; }
 
 /* ---------- responsive ---------- */
-@media (max-width: 72rem) {
+@media (max-width: 78rem) {
   .nav-toggle { display: flex; }
   .nav {
     position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch;
@@ -424,7 +424,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* ---------- read more cards on the home page ---------- */
 .readmore { margin-top: 2.6rem; }
 .readmore-h { font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-.readmore-grid { margin-top: 0.9rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.readmore-grid { margin-top: 0.9rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; }
 .readmore-card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.15rem 1.2rem; color: var(--text); transition: border-color 0.2s ease, transform 0.2s ease; }
 .readmore-card:hover { border-color: rgba(247, 200, 69, 0.45); transform: translateY(-2px); color: var(--text); }
 .readmore-card b { display: block; color: var(--head); font-size: 0.95rem; font-weight: 600; letter-spacing: -0.01em; }
@@ -439,8 +439,29 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 46rem) { .doc dl.example { grid-template-columns: 1fr; } }
 
 @media (max-width: 46rem) {
-  .doc-top .doc-nav { flex-wrap: nowrap; overflow-x: auto; gap: 0.2rem; padding-bottom: 0.15rem; scrollbar-width: none; -ms-overflow-style: none; -webkit-overflow-scrolling: touch; }
-  .doc-top .doc-nav::-webkit-scrollbar { display: none; }
-  .doc-top .doc-nav a { white-space: nowrap; flex: 0 0 auto; padding-left: 0.4rem; padding-right: 0.4rem; }
+  .doc-top .doc-nav { flex-wrap: wrap; gap: 0.1rem 0.2rem; padding-bottom: 0.15rem; }
+  .doc-top .doc-nav a { white-space: nowrap; padding-left: 0.4rem; padding-right: 0.4rem; }
   .doc-top .doc-nav a:first-child { display: none; }
 }
+
+/* Now and Writing pages */
+.doc .updated { margin-top: 0.85rem; color: var(--muted); font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; }
+.doc .empty-state { margin-top: 1.6rem; border: 1px solid var(--line); border-radius: 14px; padding: 1.5rem 1.6rem; background: rgba(255, 255, 255, 0.02); }
+.doc .empty-state h2 { margin: 0; font-size: 1.05rem; color: var(--head); padding-left: 0; }
+.doc .empty-state h2::before { display: none; }
+.doc .empty-state p { margin: 0.5rem 0 0; color: var(--muted); }
+.doc .post-list { margin-top: 1.6rem; display: grid; gap: 0.9rem; }
+.doc .post-item { display: block; border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.2rem; color: var(--text); transition: border-color 0.2s ease; }
+.doc .post-item:hover { border-color: rgba(247, 200, 69, 0.45); }
+.doc .post-item .post-date { color: var(--muted); font-size: 0.7rem; letter-spacing: 0.13em; text-transform: uppercase; }
+.doc .post-item h2 { margin: 0.35rem 0 0; font-size: 1.05rem; }
+.doc .post-item p { margin: 0.4rem 0 0; color: var(--muted); font-size: 0.92rem; }
+
+.doc .btn-note { margin-top: 0.9rem; color: var(--muted); font-size: 0.82rem; }
+
+.doc .embed { margin-top: 1.5rem; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #0B1524; }
+.doc .embed-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--line); }
+.doc .embed-bar span { color: var(--muted); font-size: 0.72rem; letter-spacing: 0.13em; text-transform: uppercase; }
+.doc .embed iframe { display: block; width: 100%; height: 720px; border: 0; background: #0B1524; }
+.doc .embed-mobile { display: none; margin: 0; padding: 1.4rem 1rem; color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 46rem) { .doc .embed iframe { display: none; } .doc .embed-mobile { display: block; } .doc .embed-bar .btn { width: 100%; justify-content: center; } }
